@@ -11,6 +11,6 @@ This repository contains the project brief and raw dataset for analyzing Kijani 
 
 ## Expected project outputs
 
-Add your completed notebook, cleaned dataset, and three recommendations to this repository. Publish the Tableau dashboard to Tableau Public and include its link here when available.
+Add your completed notebook, cleaned dataset, and three recommendations to a GitHub repository. Publish the Tableau dashboard to Tableau Public and include its link in that repository when available.
 
 Read the brief carefully, document your cleaning decisions, and do not guess missing financial values—derive them only when the available data supports it.
